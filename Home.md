@@ -7,4 +7,4 @@ Modul tutor 2023 ini dibuat untuk menunjang .
 1. Perkenalan tentang Lab Alpro
 2. Konsep MVC (Model View Controllers)
 3. Database dan CRUD pada Laravel
-4. RESTful API dan Testing
+4. Docker dan RESTful API
